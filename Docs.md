@@ -71,6 +71,8 @@ this class is the main class for the application
 > creates a module adds it to the application then returns the module
 
 ## Application events
+An event can only be set to one function
+
 > ### on_input: this is ran when the user inputs a string
 
 > ### on_quit: this is ran on quit 

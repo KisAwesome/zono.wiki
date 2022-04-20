@@ -145,4 +145,24 @@ An event can only be set to one function
 > this is ran when the user presses ctrl+c
 
 ## Context
+> ### app 
+> An instance of the application 
+
+> ### args
+>
+>the arguments passed in to the context this will be a list
+>
+>if this is for a completer function it will be the current input
+
+> ### store
+>
+> This is a dictionary which can store anything that is related to the current state of the application
+
+if the context is called from a completer function it will have 2 extra attributes 
+
+> ### MatchCompleter
+> this should be returned from the completer function this signifies that the current input must match for it to complete
+
+> ### NoMatchCompleter
+> this will match no matter the input 
 

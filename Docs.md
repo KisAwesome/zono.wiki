@@ -99,11 +99,20 @@ A module is a group of commands
 ## Command
 A command is a function wrapper with some extra features 
 
+> ### error
+>@error()
+>
+> registers an error handler for a command this is ran when an exception is raised inside a command 
+
 > ### completer
 >@completer()
 >
 >registers a auto-completer for a command this is ran when a command name is typed and then tab is pressed for example
 >if the user types play and then pressed tab the function will be called this function should return a list of possible completions 
+```py
+def completer(ctx):
+    return ['snake','pong','tetris']
+```
 
 
 ## Application events
@@ -125,7 +134,9 @@ An event can only be set to one function
 > this is ran when the indentation is changed and when a module is opened
 
 > ### on_command_error 
-> this is ran when a command encounters an error
+> this is ran when a command encounters an error 
+>
+> this event is only ran when the command which encounters an error does not have a separate error handler 
 
 > ### on_event_error 
 > this is ran when an error occurs in an event 
@@ -133,5 +144,5 @@ An event can only be set to one function
 > ### ctrl_c_event 
 > this is ran when the user presses ctrl+c
 
-
+## Context
 

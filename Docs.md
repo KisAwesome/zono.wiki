@@ -70,6 +70,14 @@ this class is the main class for the application
 > ### module(name,description)
 > creates a module adds it to the application then returns the module
 
+## Module
+A module is a group of commands 
+
+> ### @command(name=None,description='',aliases=[])
+> Registers a command into the module name is optional and defaults to the function name
+> if aliases are provided duplicates will be created with the alias name
+
+
 ## Application events
 An event can only be set to one function
 

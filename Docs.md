@@ -88,21 +88,29 @@ A command is a function wrapper with some extra features
 ## Application events
 An event can only be set to one function
 
-> ### on_input: this is ran when the user inputs a string
+> ### on_input
+>this is ran when the user inputs a string
 
-> ### on_quit: this is ran on quit 
+> ### on_quit
+>this is ran on quit 
 
-> ### eof: this is ran on an eof interupt
+> ### eof 
+>this is ran on an eof interrupt
 
-> ### command_not_found: this is ran when a command is not found
+> ### command_not_found 
+>this is ran when a command is not found
 
-> ### indentation_changed: this is ran when the indentation is changed and when a module is opened
+> ### indentation_changed 
+>this is ran when the indentation is changed and when a module is opened
 
-> ### on_command_error: this is ran when a command encounters an error
+> ### on_command_error 
+>this is ran when a command encounters an error
 
-> ### on_event_error: this is ran when an error occurs in an event
+> ### on_event_error 
+>this is ran when an error occurs in an event
 
-> ### ctrl_c_event: this is ran when the user presses ctrl+c
+> ### ctrl_c_event 
+>this is ran when the user presses ctrl+c
 
 
 

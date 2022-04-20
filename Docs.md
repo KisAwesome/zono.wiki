@@ -77,6 +77,13 @@ A module is a group of commands
 > Registers a command into the module name is optional and defaults to the function name
 > if aliases are provided duplicates will be created with the alias name
 
+## Command
+A command is a function wrapper with some extra features 
+
+> ### @completer()
+>registers a auto-completer for a command this is ran when a command name is typed and then tab is pressed for example
+>if the user types play and then pressed tab the function will be called this function should return a list of possible completions 
+
 
 ## Application events
 An event can only be set to one function

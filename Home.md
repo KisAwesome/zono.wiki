@@ -25,6 +25,7 @@ cl.major_log('Major info') #gets attention in the console
 cl.error('Test error')
 ```
 Output:
+
 <img width="570" alt="image" src="https://user-images.githubusercontent.com/70270428/164168102-92cbc3d4-7187-4ca9-a687-e96bab85f917.png">
 
 

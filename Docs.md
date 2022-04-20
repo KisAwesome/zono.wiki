@@ -158,7 +158,8 @@ An event can only be set to one function
 >
 > This is a dictionary which can store anything that is related to the current state of the application
 
-if the context is called from a completer function it will have 2 extra attributes 
+>### Completers 
+>if the context is called from a completer function it will have 2 extra attributes 
 
 > ### MatchCompleter
 > this should be returned from the completer function this signifies that the current input must match for it to complete

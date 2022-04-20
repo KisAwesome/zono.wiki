@@ -20,7 +20,23 @@ zono.colorlogger implements a few functions that print logs to the console
 import zono.colorlogger as cl
 
 cl.log('Test log')
-cl.error('Test error')
 cl.info('Test info')
 cl.major_log('Major info') #gets attention in the console
+cl.error('Test error')
+```
+Output:
+<img width="570" alt="image" src="https://user-images.githubusercontent.com/70270428/164168102-92cbc3d4-7187-4ca9-a687-e96bab85f917.png">
+
+
+# zono.mac_vendor
+zono.mac_vendor is a simple function that gets the vendor of a mac address the vendor list is locally stored in a text file
+```py
+import zono.mac_vendor
+mac_lookup = zono.mac_vendor.MacLookup()
+print(mac_lookup.lookup('00:09:0f:09:00:12'))
+```
+
+Output:
+```
+Fortinet Inc.
 ```
